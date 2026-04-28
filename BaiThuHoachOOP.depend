@@ -1,0 +1,78 @@
+# depslib dependency file v1.0
+1777304475 source:c:\users\msi\documents\codeblock\baithuhoachoop\manchoi.cpp
+	<iostream>
+	"ManChoi.h"
+
+1777304475 c:\users\msi\documents\codeblock\baithuhoachoop\manchoi.h
+
+1777304475 source:c:\users\msi\documents\codeblock\baithuhoachoop\nguoichoi.cpp
+	"NguoiChoi.h"
+
+1777304475 c:\users\msi\documents\codeblock\baithuhoachoop\nguoichoi.h
+	<string>
+
+1777304475 source:c:\users\msi\documents\codeblock\baithuhoachoop\main.cpp
+	<iostream>
+	<cstdlib>
+	<ctime>
+	"NguoiChoi.h"
+	"ManChoi.h"
+	"TroChoi.h"
+
+1777304475 c:\users\msi\documents\codeblock\baithuhoachoop\trochoi.h
+	"NguoiChoi.h"
+	"ManChoi.h"
+	"SoBiMat.h"
+
+1777306416 c:\users\msi\documents\codeblock\baithuhoachoop\sobimat.h
+	"KetQuaDoan.h"
+
+1777223579 c:\users\msi\documents\codeblock\baithuhoachoop\ketquadoan.h
+	<bits/stdc++.h>
+
+1777308256 source:c:\users\msi\documents\codeblock\baithuhoachoop\trochoi.cpp
+	"TroChoi.h"
+
+1777306416 source:c:\users\msi\documents\codeblock\baithuhoachoop\sobimat.cpp
+	"SoBiMat.h"
+
+1777338962 source:c:\users\user\downloads\baithuhoachoop (1)\ketquadoan.cpp
+	"KetQuaDoan.h"
+
+1777198378 c:\users\user\downloads\baithuhoachoop (1)\ketquadoan.h
+	<bits/stdc++.h>
+
+1777279274 source:c:\users\user\downloads\baithuhoachoop (1)\main.cpp
+	<iostream>
+	<cstdlib>
+	<ctime>
+	"NguoiChoi.h"
+	"ManChoi.h"
+	"TroChoi.h"
+
+1777279274 c:\users\user\downloads\baithuhoachoop (1)\nguoichoi.h
+	<string>
+
+1777279274 c:\users\user\downloads\baithuhoachoop (1)\manchoi.h
+
+1777279274 c:\users\user\downloads\baithuhoachoop (1)\trochoi.h
+	"NguoiChoi.h"
+	"ManChoi.h"
+	"SoBiMat.h"
+
+1777281216 c:\users\user\downloads\baithuhoachoop (1)\sobimat.h
+	"KetQuaDoan.h"
+
+1777279274 source:c:\users\user\downloads\baithuhoachoop (1)\manchoi.cpp
+	<iostream>
+	"ManChoi.h"
+
+1777279274 source:c:\users\user\downloads\baithuhoachoop (1)\nguoichoi.cpp
+	"NguoiChoi.h"
+
+1777281216 source:c:\users\user\downloads\baithuhoachoop (1)\sobimat.cpp
+	"SoBiMat.h"
+
+1777283056 source:c:\users\user\downloads\baithuhoachoop (1)\trochoi.cpp
+	"TroChoi.h"
+
